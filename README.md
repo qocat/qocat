@@ -27,10 +27,18 @@ discord: qocat
 
 ---
 
-<div align="center">
+<table>
+<tr>
+<td>
 
 <img src="https://github-readme-stats.vercel.app/api?username=qocat&theme=dark&show_icons=true">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qocat&theme=dark&layout=compact">
+</td>
 
-</div>
+<td>
+
+<img src="https://your-photo.jpg" width="300">
+
+</td>
+</tr>
+</table>
