@@ -31,7 +31,7 @@ discord: qocat
 <tr>
 <td>
 
-<img src="https://github-readme-stats.vercel.app/api?username=qocat&theme=dark&show_icons=true">
+<img src="github-metrics.svg">
 
 </td>
 
